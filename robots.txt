@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://primefix-web.com/sitemap.xml
